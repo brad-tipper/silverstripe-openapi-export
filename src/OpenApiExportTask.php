@@ -1,6 +1,6 @@
 <?php
 
-namespace BradTipper\RestfulFramework\OpenApi;
+namespace BradTipper\OpenApiExport;
 
 use SilverStripe\Control\Director;
 use SilverStripe\Core\Config\Configurable;
