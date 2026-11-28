@@ -10,7 +10,7 @@
     },
     "autoload": {
         "psr-4": {
-            "BradTipper\\RestfulFramework\\OpenApi\\": "src/OpenApi/"
+            "BradTipper\\OpenApiExport\\": "src/"
         }
     },
     "minimum-stability": "dev",

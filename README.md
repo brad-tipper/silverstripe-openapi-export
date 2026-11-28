@@ -13,7 +13,7 @@ composer require bradtipper/silverstripe-openapi-export
 Give each routed controller a static `describe` method:
 
 ```php
-use BradTipper\RestfulFramework\OpenApi\Spec;
+use BradTipper\OpenApiExport\Spec;
 
 public static function describe(Spec $spec): void
 {
@@ -32,12 +32,12 @@ Export:
 vendor/bin/sake tasks:openapi-export --output=openapi.json --title="My API"
 ```
 
-Only controllers routed in `Director.rules` are described. See `src/OpenApi/Spec.php` for the schema and operation helpers.
+Only controllers routed in `Director.rules` are described. See `src/Spec.php` for the schema and operation helpers.
 
 ## Config
 
 ```yaml
-BradTipper\RestfulFramework\OpenApi\OpenApiExportTask:
+BradTipper\OpenApiExport\OpenApiExportTask:
   server_url: 'https://example.com'      # optional; defaults to the site base URL
   schema_providers:                      # classes with a static register(Spec $spec) for shared schemas
     - App\Api\CommonSchemas

@@ -1,6 +1,6 @@
 <?php
 
-namespace BradTipper\RestfulFramework\OpenApi;
+namespace BradTipper\OpenApiExport;
 
 /**
  * Tiny OpenAPI 3.1 builder. Controllers describe their endpoints in a static
