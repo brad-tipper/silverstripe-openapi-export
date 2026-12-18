@@ -1,3 +1,5 @@
+> **Beta:** this repo is considered beta and should not be used in production.
+
 # silverstripe-openapi-export
 
 Describe your Silverstripe API controllers in code and export an OpenAPI 3.1 document with a build task. The output feeds typed client generators such as hey-api.
